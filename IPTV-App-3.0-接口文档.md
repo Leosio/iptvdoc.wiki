@@ -105,6 +105,9 @@
 | *items.bgcolor* | string | 字幕背景颜色 |
 | *items.fontcolor* | string | 字幕字体颜色 |
 | *items.content* | string | 字幕内容 |
+| *settings.interval* | intger | 加载下一条字幕间隔时间 |
+| *settings.caption_loop_type* | intger | 字幕循环模式<br> 1 全部播放完毕关闭显示<br> 2 播放完毕自动循环播放 |
+| *settings.caption_load_type* | intger | 字幕加载模式：<br> 1 换台继续播放<br> 2 换台重新播放 |
 
 ### 7.**一级页面字幕**
 * 接口说明：无
@@ -120,7 +123,9 @@
 | *total* | intger | 字幕总条数 |
 | *items.id* | intger | 字幕id |
 | *items.content* | string | 字幕内容 |
-
+| *settings.interval* | intger | 加载下一条字幕间隔时间 |
+| *settings.caption_loop_type* | intger | 字幕循环模式<br> 1 全部播放完毕关闭显示<br> 2 播放完毕自动循环播放 |
+| *settings.caption_load_type* | intger | 字幕加载模式：<br> 1 换台继续播放<br> 2 换台重新播放 |
 
 
 ####  **状态码说明** 
