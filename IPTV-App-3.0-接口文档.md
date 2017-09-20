@@ -30,8 +30,8 @@
 
 | 字段 | 类型 | 说明 |	  
 | :--: | :--:| :-- |
-| *total* | intger | 幻灯片总条数 |
-| *interval* | intger | 幻灯片播放间隔时间 |
+| *total* | integer | 幻灯片总条数 |
+| *interval* | integer | 幻灯片播放间隔时间 |
 | *items.id* | string | 幻灯片id |
 | *items.src* | string | 幻灯片图片地址 |
 
@@ -46,8 +46,8 @@
 
 | 字段 | 类型 | 说明 |	  
 | :--: | :--:| :-- |
-| *total* | intger | 图片广告总条数 |
-| *items.id* | intger | 图片广告id |
+| *total* | integer | 图片广告总条数 |
+| *items.id* | integer | 图片广告id |
 | *items.src* | string | 图片广告地址 |
 | *items.time* | string | 图片广告播放间隔时间 |
 | *items.position* | string | 图片广告位置 <br> top_left 左上角 <br>top_right 右上角 <br>bottom_left 左下角 <br>bottom_right 右下角 <br>bottom_center 下部居中  |
@@ -65,9 +65,9 @@
 
 | 字段 | 类型 | 说明 |	  
 | :--: | :--:| :-- |
-| *total* | intger | 广告总条数 |
-| *items.id* | intger | 广告id |
-| *items.time* | intger | 广告播放时间 |
+| *total* | integer | 广告总条数 |
+| *items.id* | integer | 广告id |
+| *items.time* | integer | 广告播放时间 |
 | *items.type* | string | 广告类型 <br> pic 图片广告  <br> video 视频广告 |
 | *items.src* | string | 广告地址 |
 
@@ -82,9 +82,9 @@
 
 | 字段 | 类型 | 说明 |	  
 | :--: | :--:| :-- |
-| *total* | intger | 广告总条数 |
-| *items.id* | intger | 广告id |
-| *items.time* | intger | 广告播放时间 |
+| *total* | integer | 广告总条数 |
+| *items.id* | integer | 广告id |
+| *items.time* | integer | 广告播放时间 |
 | *items.type* | string | 广告类型 <br> pic 图片广告  <br> video 视频广告 |
 | *items.src* | string | 广告地址 |
 
@@ -99,15 +99,15 @@
 
 | 字段 | 类型 | 说明 |	  
 | :--: | :--:| :-- |
-| *total* | intger | 字幕总条数 |
-| *items.id* | intger | 字幕id |
-| *items.time* | intger | 字幕播放次数 |
+| *total* | integer | 字幕总条数 |
+| *items.id* | integer | 字幕id |
+| *items.time* | integer | 字幕播放次数 |
 | *items.bgcolor* | string | 字幕背景颜色 |
 | *items.fontcolor* | string | 字幕字体颜色 |
 | *items.content* | string | 字幕内容 |
-| *settings.interval* | intger | 加载下一条字幕间隔时间 |
-| *settings.caption_loop_type* | intger | 字幕循环模式<br> 1 全部播放完毕关闭显示<br> 2 播放完毕自动循环播放 |
-| *settings.caption_load_type* | intger | 字幕加载模式：<br> 1 换台继续播放<br> 2 换台重新播放 |
+| *settings.interval* | integer | 加载下一条字幕间隔时间 |
+| *settings.caption_loop_type* | integer | 字幕循环模式<br> 1 全部播放完毕关闭显示<br> 2 播放完毕自动循环播放 |
+| *settings.caption_load_type* | integer | 字幕加载模式：<br> 1 换台继续播放<br> 2 换台重新播放 |
 
 ### 7.**一级页面字幕**
 * 接口说明：无
@@ -120,12 +120,12 @@
 
 | 字段 | 类型 | 说明 |	  
 | :--: | :--:| :-- |
-| *total* | intger | 字幕总条数 |
-| *items.id* | intger | 字幕id |
+| *total* | integer | 字幕总条数 |
+| *items.id* | integer | 字幕id |
 | *items.content* | string | 字幕内容 |
-| *settings.interval* | intger | 加载下一条字幕间隔时间 |
-| *settings.caption_loop_type* | intger | 字幕循环模式<br> 1 全部播放完毕关闭显示<br> 2 播放完毕自动循环播放 |
-| *settings.caption_load_type* | intger | 字幕加载模式：<br> 1 换台继续播放<br> 2 换台重新播放 |
+| *settings.interval* | integer | 加载下一条字幕间隔时间 |
+| *settings.caption_loop_type* | integer | 字幕循环模式<br> 1 全部播放完毕关闭显示<br> 2 播放完毕自动循环播放 |
+| *settings.caption_load_type* | integer | 字幕加载模式：<br> 1 换台继续播放<br> 2 换台重新播放 |
 
 
 ####  **状态码说明** 
