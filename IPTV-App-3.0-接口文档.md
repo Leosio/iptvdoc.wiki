@@ -164,7 +164,7 @@
 | *items.name* | string | 影片名称 |
 | *items.category* | string | 分类 |
 | *items.tags* | string | 标签 |
-| *items.rank* | float | 评分 |
+| *items.rank* | string | 评分 |
 | *items.year* | string | 年份 |
 | *items.region* | string | 地区 |
 | *items.actor* | string | 导演 |
