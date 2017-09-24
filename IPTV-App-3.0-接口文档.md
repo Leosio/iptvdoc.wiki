@@ -127,6 +127,107 @@
 | *settings.caption_loop_type* | integer | 字幕循环模式<br> 1 全部播放完毕关闭显示<br> 2 播放完毕自动循环播放 |
 | *settings.caption_load_type* | integer | 字幕加载模式：<br> 1 换台继续播放<br> 2 换台重新播放 |
 
+### 8.**背景图片**
+* 接口说明：无
+* 请求地址：*/api/app/3.0/appbgpics*
+* 请求方式：*GET*
+* 参数:
+>* *token* 令牌，获取方法参见用户登录 (必填)
+
+* 响应字段说明:
+
+| 字段 | 类型 | 说明 |	  
+| :--: | :--:| :-- |
+| *item.id* | integer | 背景图片id |
+| *item.title* | string | 背景图片名称 |
+| *item.src* | string | 背景图片地址 |
+
+### 9.**vip 影城**
+* 接口说明：无
+* 请求地址：*/api/app/3.0/videos*
+* 请求方式：*GET*
+* 参数:
+>* *token* 令牌，获取方法参见用户登录 (必填)
+>* *perpage* 分页数默认为10 (选填)
+>* *keywords* 关键字 支持拼音首字母 (选填)
+>* *category* 分类id 1 电影 / 2 电视剧 (选填)
+>* *last_id* 上一个记录集的最后一个影片id, 用于取得下一个影片记录集  (选填)
+
+* 响应字段说明:
+
+| 字段 | 类型 | 说明 |	  
+| :--: | :--:| :-- |
+| *code* | integer | 状态码|
+| *msg* | string | 信息 |
+| *total* | integer | 影片总数 |
+| *items.id* | integer | 影片id |
+| *items.name* | string | 影片名称 |
+| *items.category* | string | 分类 |
+| *items.tags* | string | 标签 |
+| *items.rank* | float | 评分 |
+| *items.year* | string | 年份 |
+| *items.region* | string | 地区 |
+| *items.actor* | string | 导演 |
+| *items.poster* | string | 图标图片地址 |
+| *items.background* | string | 背景图片地址 |
+| *items.description* | string | 简介 |
+
+### 10.**vip 影城影片详情**
+* 接口说明：无
+* 请求地址：*/api/app/3.0/video/detail*
+* 请求方式：*GET*
+* 参数:
+>* *token* 令牌，获取方法参见用户登录 (必填)
+>* *id* 影片id (必填)
+
+* 响应字段说明:
+
+| 字段 | 类型 | 说明 |	  
+| :--: | :--:| :-- |
+| *code* | integer | 状态码|
+| *msg* | string | 信息 |
+| *total* | integer | 影片总数 |
+| *items.index* | integer | 影片索引 |
+| *items.url* | string | 影片地址 |
+
+### 11.**轮播频道**
+* 接口说明：无
+* 请求地址：*/api/app/3.0/lunbo*
+* 请求方式：*GET*
+* 参数:
+>* *token* 令牌，获取方法参见用户登录 (必填)
+
+* 响应字段说明:
+
+| 字段 | 类型 | 说明 |	  
+| :--: | :--:| :-- |
+| *total* | integer | 轮播频道总数 |
+| *item.id* | integer | 轮播频道id |
+| *item.name* | string | 轮播频道名称 |
+| *item.content.index* | string | 轮播频道视频索引 |
+| *item.content.name* | string | 轮播频道视频名称 |
+| *item.content.url* | string | 轮播频道视频地址 |
+
+### 12.**全局设置**
+* 接口说明：无
+* 请求地址：*/api/app/3.0/config*
+* 请求方式：*GET*
+* 参数:
+>* *token* 令牌，获取方法参见用户登录 (必填)
+
+* 响应字段说明:
+
+| 字段 | 类型 | 说明 |	  
+| :--: | :--:| :-- |
+| *admodel* | integer | 点播映前广告播放模式 |
+| *viptheater* | integer | 是否开放VIP影院 |
+| *enable_notify_before_expire* | integer | 是否启用到期前提醒 |
+| *enable_expired_notify* | integer | 是否启用到期后提醒 |
+| *days_before_expired* | integer | 到期前提醒天数 |
+| *notify_before_expire_template* | string | 到期前提醒信息 |
+| *enable_expired_notify_template* | string | 到期后提醒信息 |
+| *username* | string | 当前登录用户名 |
+| *outdate* | string | 当前用户到期时间 |
 
 ####  **状态码说明** 
 
@@ -148,3 +249,12 @@
 | *106* | token 过期失效，需要重新登录|
 | *107* | 账号已过期 |
 | *108* | 账号被禁用 |
+| *109* | 账号没有 vip 影城权限 |
+
+##### 2. VIP影城相关状态码
+| 状态码 |  说明 |	  
+| :--: | :-- |
+| *200* | vip 影片id 不能为空 |
+| *201* | 账号没有 vip 影城权限 |
+| *202* | vip 影片不存在 |
+| *203* | vip 影城没有开启 |
