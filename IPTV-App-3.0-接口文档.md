@@ -243,24 +243,24 @@
 
 * 响应字段说明:
 
-    "lunar_year": 2017,                 // 农历年
-    "lunar_month": 4,                   // 农历月
-    "lunar_day": 10,                    // 农历日
-    "lunar_month_chinese": "四月",       // (汉字)农历月
-    "lunar_day_chinese": "初十",         // (汉字)农历日  
-    "ganzhi_year": "丁酉",               // (干支)年
-    "ganzhi_month": "乙巳",              // (干支)月
-    "ganzhi_day": "壬辰",                // (干支)日
-    "animal": "鸡",                      // 生肖
-    "term": "立夏",                      // 节气
-    "is_leap": false,                    // 是否为闰月
-    "gregorian_year": 2017,              // 公历年
-    "gregorian_month": 5,                // 公历月
-    "gregorian_day": 5,                  // 公历日
-    "week_no": 5,                        // (数字)星期几
-    "week_name": "星期五",                // (汉字)星期几
-    "is_today": false,                   // 是否为今天
-    "constellation": "金牛"               // 星座
+    "lunar_year": 2017,                 // 农历年		 <br>
+    "lunar_month": 4,                   // 农历月		 <br>
+    "lunar_day": 10,                    // 农历日		 <br>
+    "lunar_month_chinese": "四月",       // (汉字)农历月		<br>
+    "lunar_day_chinese": "初十",         // (汉字)农历日  	<br>
+    "ganzhi_year": "丁酉",               // (干支)年		 <br>
+    "ganzhi_month": "乙巳",              // (干支)月		 <br>
+    "ganzhi_day": "壬辰",                // (干支)日		 <br>
+    "animal": "鸡",                      // 生肖			 <br>
+    "term": "立夏",                      // 节气			 <br>
+    "is_leap": false,                    // 是否为闰月		 <br>
+    "gregorian_year": 2017,              // 公历年		 <br>
+    "gregorian_month": 5,                // 公历月		 <br>
+    "gregorian_day": 5,                  // 公历日		 <br>
+    "week_no": 5,                        // (数字)星期几		 <br>
+    "week_name": "星期五",                // (汉字)星期几		 <br>
+    "is_today": false,                   // 是否为今天		 <br>
+    "constellation": "金牛"               // 星座		 <br>
 
 ### 14.****
 * 接口说明：无
