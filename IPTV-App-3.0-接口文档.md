@@ -262,7 +262,7 @@
     "is_today": false,                   // 是否为今天		 <br>
     "constellation": "金牛"               // 星座		 <br>
 
-### 14.****
+### 14.**天气**
 * 接口说明：无
 * 请求地址：*/api/app/3.0/weather*
 * 请求方式：*GET*
