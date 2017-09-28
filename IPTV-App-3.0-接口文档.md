@@ -291,8 +291,8 @@
 | :--: | :--:| :-- |
 | *code* | integer | 状态码 |
 | *msg* | string | 信息 |
-| *items.time | integer | 节目播放时间 |
-| *items.program * | string | 节目名称 |
+| *items.time* | integer | 节目播放时间 |
+| *items.program* | string | 节目名称 |
 
 ####  **状态码说明** 
 
