@@ -46,13 +46,12 @@
 
 | 字段 | 类型 | 说明 |	  
 | :--: | :--:| :-- |
-| *total* | integer | 图片广告总条数 |
-| *items.id* | integer | 图片广告id |
-| *items.src* | string | 图片广告地址 |
-| *items.time* | string | 图片广告播放间隔时间 |
-| *items.position* | string | 图片广告位置 <br> top_left 左上角 <br>top_right 右上角 <br>bottom_left 左下角 <br>bottom_right 右下角 <br>bottom_center 下部居中  |
-| *items.height* | string | 图片广告高度 |
-| *items.width* | string | 图片广告宽度 |
+| *item.id* | integer | 图片广告id |
+| *item.src* | string | 图片广告地址 |
+| *item.time* | string | 图片广告播放间隔时间 |
+| *item.position* | string | 图片广告位置 <br> top_left 左上角 <br>top_right 右上角 <br>bottom_left 左下角 <br>bottom_right 右下角 <br>bottom_center 下部居中  |
+| *item.height* | string | 图片广告高度 |
+| *item.width* | string | 图片广告宽度 |
 
 ### 4.**apk启动广告**
 * 接口说明：无
@@ -65,11 +64,10 @@
 
 | 字段 | 类型 | 说明 |	  
 | :--: | :--:| :-- |
-| *total* | integer | 广告总条数 |
-| *items.id* | integer | 广告id |
-| *items.time* | integer | 广告播放时间 |
-| *items.type* | string | 广告类型 <br> pic 图片广告  <br> video 视频广告 |
-| *items.src* | string | 广告地址 |
+| *item.id* | integer | 广告id |
+| *item.time* | integer | 广告播放时间 |
+| *item.type* | string | 广告类型 <br> pic 图片广告  <br> video 视频广告 |
+| *item.src* | string | 广告地址 |
 
 ### 5.**播放前广告**
 * 接口说明：无
@@ -82,11 +80,10 @@
 
 | 字段 | 类型 | 说明 |	  
 | :--: | :--:| :-- |
-| *total* | integer | 广告总条数 |
-| *items.id* | integer | 广告id |
-| *items.time* | integer | 广告播放时间 |
-| *items.type* | string | 广告类型 <br> pic 图片广告  <br> video 视频广告 |
-| *items.src* | string | 广告地址 |
+| *item.id* | integer | 广告id |
+| *item.time* | integer | 广告播放时间 |
+| *item.type* | string | 广告类型 <br> pic 图片广告  <br> video 视频广告 |
+| *item.src* | string | 广告地址 |
 
 ### 6.**直播字幕**
 * 接口说明：无
@@ -273,6 +270,7 @@
 
 | 字段 | 类型 | 说明 |	  
 | :--: | :--:| :-- |
+| *city* | string | 所在城市 |
 | *weather* | string | 实时天气情况 |
 | *temperature* | string | 实时温度 |
 | *temperature_min* | string | 今日最低温度 |
