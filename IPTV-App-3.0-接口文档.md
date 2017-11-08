@@ -46,12 +46,13 @@
 
 | 字段 | 类型 | 说明 |	  
 | :--: | :--:| :-- |
-| *item.id* | integer | 图片广告id |
-| *item.src* | string | 图片广告地址 |
-| *item.time* | string | 图片广告播放间隔时间 |
-| *item.position* | string | 图片广告位置 <br> top_left 左上角 <br>top_right 右上角 <br>bottom_left 左下角 <br>bottom_right 右下角 <br>bottom_center 下部居中  |
-| *item.height* | string | 图片广告高度 |
-| *item.width* | string | 图片广告宽度 |
+| *total* | integer | 图片广告总条数 |
+| *items.id* | integer | 图片广告id |
+| *items.src* | string | 图片广告地址 |
+| *items.time* | string | 图片广告播放间隔时间 |
+| *items.position* | string | 图片广告位置 <br> top_left 左上角 <br>top_right 右上角 <br>bottom_left 左下角 <br>bottom_right 右下角 <br>bottom_center 下部居中  |
+| *items.height* | string | 图片广告高度 |
+| *items.width* | string | 图片广告宽度 |
 
 ### 4.**apk启动广告**
 * 接口说明：无
@@ -64,10 +65,11 @@
 
 | 字段 | 类型 | 说明 |	  
 | :--: | :--:| :-- |
-| *item.id* | integer | 广告id |
-| *item.time* | integer | 广告播放时间 |
-| *item.type* | string | 广告类型 <br> pic 图片广告  <br> video 视频广告 |
-| *item.src* | string | 广告地址 |
+| *total* | integer | 广告总条数 |
+| *items.id* | integer | 广告id |
+| *items.time* | integer | 广告播放时间 |
+| *items.type* | string | 广告类型 <br> pic 图片广告  <br> video 视频广告 |
+| *items.src* | string | 广告地址 |
 
 ### 5.**播放前广告**
 * 接口说明：无
@@ -80,10 +82,11 @@
 
 | 字段 | 类型 | 说明 |	  
 | :--: | :--:| :-- |
-| *item.id* | integer | 广告id |
-| *item.time* | integer | 广告播放时间 |
-| *item.type* | string | 广告类型 <br> pic 图片广告  <br> video 视频广告 |
-| *item.src* | string | 广告地址 |
+| *total* | integer | 广告总条数 |
+| *items.id* | integer | 广告id |
+| *items.time* | integer | 广告播放时间 |
+| *items.type* | string | 广告类型 <br> pic 图片广告  <br> video 视频广告 |
+| *items.src* | string | 广告地址 |
 
 ### 6.**直播字幕**
 * 接口说明：无
@@ -222,7 +225,7 @@
 | *enable_expired_notify* | integer | 是否启用到期后提醒 |
 | *days_before_expired* | integer | 到期前提醒天数 |
 | *notify_before_expire_template* | string | 到期前提醒信息 |
-| *enable_expired_notify_template* | string | 到期后提醒信息 |
+| *expired_notify_template* | string | 到期后提醒信息 |
 | *enable_systempwd* | integer | 是否开启系统设置控制密码 |
 | *systempwd* | string | 系统设置密码 |
 | *enable_ntp* | integer | 内网NTP时间校准 |
@@ -270,7 +273,6 @@
 
 | 字段 | 类型 | 说明 |	  
 | :--: | :--:| :-- |
-| *city* | string | 所在城市 |
 | *weather* | string | 实时天气情况 |
 | *temperature* | string | 实时温度 |
 | *temperature_min* | string | 今日最低温度 |
@@ -281,7 +283,7 @@
 * 请求地址：*/api/app/3.0/epg*
 * 请求方式：*GET*
 * 参数:
->* *name* 电视频道名 例如: CCTV-1, 综合频道
+>* *name* 电视频道名 从 api/app/2.0/livechannels 接口获取的 channels.name 字段 例如: CCTV-1
 
 * 响应字段说明:
 
